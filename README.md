@@ -1,4 +1,4 @@
-TikTokMarketingPro V3.6 (hhcclin/tiktok-update)
+# TikTokMarketingPro V3.6 (hhcclin/tiktok-update)
 
 Kho lưu trữ chính thức cung cấp bản cập nhật, tệp kiểm tra phiên bản (version.json) và bộ cài phát hành mới nhất của TikTokMarketingPro V3.6 dành cho Windows.
 Official release and auto-update repository for TikTokMarketingPro V3.6 — a Windows desktop tool for multi-profile TikTok account management, proxy assignment, cookie login, channel video scanning, and comment workflows.
