@@ -1,4 +1,4 @@
-# [TikTokMarketingPro V3.6](https://github.com/hhcclin/tiktok-update/releases/tag/v3.6)
+# [TikTokMarketingPro V3.6](https://github.com/hhcclin/tiktok-update/releases/download/v3.6/TikTokMarketingPro_v3.6.zip)
 Zalo: 0787789195 Telegram: @linhhcc
 
 Kho lưu trữ chính thức cung cấp bản cập nhật, tệp kiểm tra phiên bản (`version.json`) và bộ cài phát hành mới nhất của **TikTokMarketingPro V3.6** dành cho Windows.
