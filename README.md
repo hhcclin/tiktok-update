@@ -2,9 +2,9 @@
 Free 24 giờ, anh em tải xuống test tools nhé
 Zalo: 0787789195 Telegram: @linhhcc
 
-Kho lưu trữ chính thức cung cấp bản cập nhật, tệp kiểm tra phiên bản (`version.json`) và bộ cài phát hành mới nhất của **TikTokMarketingPro V3.6** dành cho Windows.
+Kho lưu trữ chính thức cung cấp bản cập nhật, tệp kiểm tra phiên bản (`version.json`) và bộ cài phát hành mới nhất của **TikTokMarketingPro V3.7** dành cho Windows.
 
-Official release and auto-update repository for **TikTokMarketingPro V3.6** — a Windows desktop tool for multi-profile TikTok account management, proxy assignment, cookie login, channel video scanning, and comment workflows.
+Official release and auto-update repository for **TikTokMarketingPro V3.7** — a Windows desktop tool for multi-profile TikTok account management, proxy assignment, cookie login, channel video scanning, and comment workflows.
 
 ## Tính năng chính / Key Features
 
@@ -14,7 +14,7 @@ Official release and auto-update repository for **TikTokMarketingPro V3.6** — 
 - **Bình luận theo danh sách liên kết (Batch comment workflow):** Nhập nhiều đường dẫn video để thực hiện tương tác theo hàng đợi có độ trễ giữa các thao tác.
 - **Kiểm tra phiên bản tự động (Auto-update check):** Đồng bộ thông tin bản phát hành mới nhất trực tiếp qua tệp `version.json` trên nhánh `main`.
 
-## Tải xuống bản V3.6 / Download V3.6
+## Tải xuống bản V3.7 / Download V3.7
 
 1. Mở mục **Releases** ở cột bên phải trang chủ kho `hhcclin/tiktok-update` (bản gắn nhãn **Latest**).
 2. Tải gói phát hành **TikTokMarketingPro V3.6** về máy tính Windows.
@@ -27,13 +27,13 @@ Tệp `version.json` nằm ở thư mục gốc của nhánh `main` và được
 
 ```json
 {
-  "version": "3.6",
-  "release_name": "TikTokMarketingPro V3.6",
+  "version": "3.7",
+  "release_name": "TikTokMarketingPro V3.7",
   "tag": "Latest",
-  "download_url": "https://github.com/hhcclin/tiktok-update/releases/tag/v3.6"
+  "download_url": "https://github.com/hhcclin/tiktok-update/releases/download/v3.7/TikTokMarketingPro_v3.7.zip"
 }
 ```
 
 ## Từ khóa tìm kiếm / Search Keywords
 
-TikTokMarketingPro V3.6, tiktok-update, hhcclin tiktok-update, phần mềm quản lý tài khoản TikTok Windows, tool TikTok đa profile proxy, nhập cookie TikTok hàng loạt, quét video kênh TikTok lọc bình luận, TikTok multi-profile Playwright tool.
+TikTokMarketingPro V3.7, tiktok-update, hhcclin tiktok-update, phần mềm quản lý tài khoản TikTok Windows, tool TikTok đa profile proxy, nhập cookie TikTok hàng loạt, quét video kênh TikTok lọc bình luận, TikTok multi-profile Playwright tool.
