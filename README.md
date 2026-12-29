@@ -1,4 +1,4 @@
-# [TikTokMarketingPro V3.7](https://github.com/hhcclin/tiktok-update/releases/download/v3.6/TikTokMarketingPro_v3.6.zip)
+# [TikTokMarketingPro V3.7](https://github.com/hhcclin/tiktok-update/releases/download/v3.7/TikTokMarketingPro_v3.7.zip)
 Free 24 giờ, anh em tải xuống test tools nhé
 Zalo: 0787789195 Telegram: @linhhcc
 
